@@ -1,0 +1,11 @@
+ID,Name,Age,Department,Salary
+1,Alice,25,HR,45000
+2,Bob,,IT,55000
+3,Charlie,29,Finance,60000
+4,David,32,IT,
+5,Eve,28,HR,48000
+5,Eve,28,HR,48000
+6,Frank,,Finance,65000
+7,Grace,31,IT,58000
+8,Henry,26,,50000
+9,Ivy,27,HR,47000
